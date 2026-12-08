@@ -15,6 +15,8 @@ with PAJ.
   ported to JavaScript (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md))
 - Status, decisions and what comes next: [TODO.md](TODO.md)
 
+PAJ GPS and its logo are trademarks of PAJ UG (haftungsbeschränkt). This integration is unofficial and is not affiliated with, endorsed or sponsored by PAJ UG (haftungsbeschränkt).
+
 ## Highlights
 
 - One device per tracker (Discovery tab), never a switch: every feature is

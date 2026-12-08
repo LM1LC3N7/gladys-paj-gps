@@ -41,8 +41,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-PAJ and PAJ GPS are trademarks of their owner; this integration is
-unofficial and not affiliated with PAJ.
+PAJ GPS and its logo are trademarks of PAJ UG (haftungsbeschränkt). This integration is unofficial and is not affiliated with, endorsed or sponsored by PAJ UG (haftungsbeschränkt).
 
 ## LM1LC3N7/gladys-invoxia and LM1LC3N7/gladys-webuntis
 

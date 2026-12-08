@@ -11,6 +11,8 @@ SOS, choc, batterie faible, zone…). Lecture seule, par le cloud de PAJ GPS
 > pajgps-api. Signalez ce qui diffère. Intégration non officielle, sans lien
 > avec PAJ.
 
+PAJ GPS et son logo sont des marques de PAJ UG (haftungsbeschränkt). Cette intégration est non officielle, sans lien avec PAJ UG (haftungsbeschränkt) ni approuvée par PAJ UG (haftungsbeschränkt).
+
 ## Mise en place
 
 1. Saisissez l'**adresse e-mail** et le **mot de passe** de votre compte PAJ

@@ -59,6 +59,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (Main-PAJ-GPS-Logo.svg, white letters, dark card) from the header of https://www.paj-gps.de; the press area https://www.paj-gps.de/presseportal/ offers logos, no usage rule; owner PAJ UG (haftungsbeschränkt) read in https://www.paj-gps.de/impressum/. Old notice sentence in THIRD_PARTY_NOTICES.md replaced.
 - **Duplicate check**: done by the main session before the brief (lot 13);
   not repeated here.
 - **Reuse**: pajgps-api 0.4.1 (MIT, Python, read at commit `38c354a`)

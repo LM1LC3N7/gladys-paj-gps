@@ -11,6 +11,8 @@ PAJ app.
 > library. Please report what differs. Unofficial integration, not
 > affiliated with PAJ.
 
+PAJ GPS and its logo are trademarks of PAJ UG (haftungsbeschränkt). This integration is unofficial and is not affiliated with, endorsed or sponsored by PAJ UG (haftungsbeschränkt).
+
 ## Setup
 
 1. Fill in the **e-mail address** and the **password** of your PAJ GPS
