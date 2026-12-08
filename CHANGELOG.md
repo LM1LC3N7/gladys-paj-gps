@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of PAJ GPS (with its trademark notice)
@@ -64,6 +66,7 @@ the notes of the version's GitHub Release.
 - Docs: a 1 h refresh may miss an alert; use a PAJ password used nowhere
   else (it goes in the query of the login, as the API asks).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-paj-gps/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-paj-gps/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-paj-gps/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-paj-gps/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-paj-gps/releases/tag/v0.1.1
